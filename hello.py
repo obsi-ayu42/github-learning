@@ -7,3 +7,8 @@ age = input("How old are you? ")
 
 print("you are", age, "years old.")
 print("This is my second version!")
+
+favorite_language = input("What is your favorite prosgramming language? ")
+
+print("Your favorite language is", favorite_language)
+print("Keep learning and keep building!")
