@@ -13,7 +13,7 @@ favorite_language = input("What is your favorite prosgramming language? ")
 print("Your favorite language is", favorite_language)
 print("Keep learning and keep building!")
 
-print("I am learning Git and GitHub step by step!")
+print("Hello from  the PRACTICE branch!")
 
 print("This message belongs to the practice branch!")
 
