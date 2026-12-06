@@ -14,6 +14,7 @@ print("Your favorite language is", favorite_language)
 print("Keep learning and keep building!")
 
 print("Hello from main branch!")
+print("Hello from  the PRACTICE branch!")
 
 print("This message belongs to the practice branch!")
 
